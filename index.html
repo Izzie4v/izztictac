@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe Modern</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Background -->
+    <div class="background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+        <div class="blob blob3"></div>
+    </div>
+
+    <!-- Container -->
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+
+            <h1>Tic Tac Toe</h1>
+
+            <p class="subtitle">
+                Kicau Mania
+            </p>
+
+        </header>
+
+        <!-- Score -->
+        <section class="scoreboard">
+
+            <div class="score x">
+
+                <span class="title">Player X</span>
+
+                <span class="score-number" id="scoreX">
+                    0
+                </span>
+
+            </div>
+
+            <div class="score draw">
+
+                <span class="title">
+                    Draw
+                </span>
+
+                <span class="score-number" id="scoreDraw">
+                    0
+                </span>
+
+            </div>
+
+            <div class="score o">
+
+                <span class="title">
+                    Player O
+                </span>
+
+                <span class="score-number" id="scoreO">
+                    0
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- Setting -->
+
+        <section class="setting">
+
+            <div class="setting-item">
+
+                <label>Mode</label>
+
+                <select id="gameMode">
+
+                    <option value="pvp">
+                        Player vs Player
+                    </option>
+
+                    <option value="ai">
+                        Player vs AI
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="setting-item">
+
+                <label>Difficulty</label>
+
+                <select id="difficulty">
+
+                    <option value="easy">
+                        Easy
+                    </option>
+
+                    <option value="medium">
+                        Medium
+                    </option>
+
+                    <option value="hard">
+                        Impossible
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+        <!-- Status -->
+
+        <div id="status">
+
+            Giliran Player X
+
+        </div>
+
+        <!-- Board -->
+
+        <section class="board" id="board">
+
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+
+        </section>
+
+        <!-- Winner -->
+
+        <div id="winnerPopup" class="winner hidden">
+
+            <h2 id="winnerText">
+
+                Player X Menang!
+
+            </h2>
+
+            <button id="playAgain">
+
+                Main Lagi
+
+            </button>
+
+        </div>
+
+        <!-- Button -->
+
+        <section class="buttons">
+
+            <button id="restart">
+
+                Restart
+
+            </button>
+
+            <button id="resetScore">
+
+                Reset Score
+
+            </button>
+
+        </section>
+
+        <footer>
+
+            Created with HTML CSS JavaScript
+
+        </footer>
+
+    </div>
+
+    <!-- Confetti -->
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
